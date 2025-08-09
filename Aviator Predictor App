@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sleek Apple-Style Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MyWebApp</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero fade-in">
+    <div class="hero-text">
+      <h1>Experience Simplicity</h1>
+      <p>Clean. Modern. Elegant. Designed to impress.</p>
+      <button>Get Started</button>
+    </div>
+    <div class="hero-placeholder"></div>
+  </section>
+
+  <section class="features fade-in">
+    <div class="feature-card"></div>
+    <div class="feature-card"></div>
+    <div class="feature-card"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MyWebApp. All rights reserved.</p>
+  </footer>
+</body>
+</html>￼Enter
